@@ -1,0 +1,64 @@
+# Privacy Policy for UpBuddy - Proposal Generator
+
+**Last updated: February 19, 2026**
+
+## What Data We Collect
+
+UpBuddy collects and stores the following data **locally on your device only**:
+
+- **API Keys**: Your Gemini or ChatGPT API key (encrypted in Chrome storage)
+- **Profile Information**: Your professional bio/skills you provide
+- **Preferences**: Selected AI provider, default tone, length settings, custom prompt templates
+- **Proposal History**: Previously generated proposals (last 10, stored locally)
+- **Job Information**: When generating proposals, we temporarily process job titles, descriptions, and requirements from Upwork pages you visit
+
+## How We Use Your Data
+
+All data is used **exclusively** to:
+1. Generate personalized job proposals using your chosen AI service
+2. Remember your preferences across browser sessions
+3. Provide proposal history for reference
+
+## Data Storage & Security
+
+- All data is stored locally using Chrome's sync storage
+- Your API keys are stored securely and never shared
+- No data is sent to our servers - we don't have any servers
+- API calls go directly from your browser to Google/OpenAI APIs
+
+## Third-Party Services
+
+When you click "Generate," the extension sends your profile info and job details to:
+- **Google Gemini API** (if selected), or
+- **OpenAI ChatGPT API** (if selected)
+
+These services process the data according to their own privacy policies:
+- [Google AI Studio Privacy](https://ai.google.dev/terms)
+- [OpenAI Privacy Policy](https://openai.com/policies/privacy-policy)
+
+## Data Sharing
+
+We **DO NOT**:
+- Collect, store, or transmit your data to any third-party servers
+- Sell or share your information with anyone
+- Track your browsing activity
+- Access your Upwork account credentials
+
+## Your Rights
+
+You can:
+- Delete all data by uninstalling the extension
+- Clear proposal history from the extension settings
+- Remove API keys anytime
+
+## Changes to This Policy
+
+We may update this policy occasionally. Check the "Last updated" date above.
+
+## Contact
+
+For questions about privacy, contact: jahangirmustafa695@gmail.com
+
+---
+
+By using UpBuddy, you agree to this privacy policy.
